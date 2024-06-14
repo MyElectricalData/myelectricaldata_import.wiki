@@ -31,7 +31,7 @@ Depuis la v0.8.X, une dashboard est disponible sur le port 5000.
 * Github Repository : https://github.com/m4dm4rtig4n/myelectricaldata
 * Docker Hub Images : https://hub.docker.com/r/m4dm4rtig4n/myelectricaldata
 * Hassio Addons : https://github.com/alexbelgium/hassio-addons/tree/master/myelectricaldata
-* Home Assistant Cards : https://github.com/MyElectricalData/content-card-linky
+* Home Assistant Card : https://github.com/MyElectricalData/content-card-linky
 
 ## Informations
 
